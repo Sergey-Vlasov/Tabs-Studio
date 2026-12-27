@@ -1,0 +1,12 @@
+﻿<Window x:Class="TabsStudioAutoOpener.OptionsDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="AutoOpener Options" Height="181" Width="800">
+    <Grid Margin="5">
+        <Button Height="23" Margin="0,0,81,0" Name="button1" VerticalAlignment="Bottom" Click="button1_Click" IsDefault="True" HorizontalAlignment="Right" Width="75">Save</Button>
+        <Button Height="23" HorizontalAlignment="Right" Name="button2" VerticalAlignment="Bottom" Width="75" IsCancel="True">Cancel</Button>
+        <TextBox Height="23" Name="textBox1" VerticalAlignment="Top" Margin="112,0,0,0" />
+        <Label Name="label1" Height="23" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="0,-2,0,0">Allowed extensions:</Label>
+    </Grid>
+</Window>
+    
