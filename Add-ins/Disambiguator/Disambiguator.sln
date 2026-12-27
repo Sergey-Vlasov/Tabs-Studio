@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.25420.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Disambiguator", "Disambiguator\Disambiguator.csproj", "{A6F6B8A9-0A7F-421F-8473-C9878EE4F131}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UnitTests", "UnitTests\UnitTests.csproj", "{714D550D-9305-4141-ACED-A2D83B9E3750}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A6F6B8A9-0A7F-421F-8473-C9878EE4F131}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6F6B8A9-0A7F-421F-8473-C9878EE4F131}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6F6B8A9-0A7F-421F-8473-C9878EE4F131}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6F6B8A9-0A7F-421F-8473-C9878EE4F131}.Release|Any CPU.Build.0 = Release|Any CPU
+		{714D550D-9305-4141-ACED-A2D83B9E3750}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{714D550D-9305-4141-ACED-A2D83B9E3750}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{714D550D-9305-4141-ACED-A2D83B9E3750}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{714D550D-9305-4141-ACED-A2D83B9E3750}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
