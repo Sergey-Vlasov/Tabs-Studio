@@ -1,1 +1,3 @@
-[Tabs Studio](https://tabsstudio.com/) is a Visual Studio and SQL Server Management Studio extension (with Visual Studio 2026 and SSMS 22 support) empowering you to work comfortably with any number of open documents.
+[Tabs Studio](https://tabsstudio.com/) is a Visual Studio and SQL Server Management Studio extension empowering you to work comfortably with any number of open documents.
+
+[Add-ins documentation](https://tabsstudio.com/documentation/add-ins.html).
