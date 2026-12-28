@@ -1,0 +1,59 @@
+﻿<DataTrigger Binding="{Binding Path=(TabsStudioMarker:Properties.HighlightIndex), RelativeSource={RelativeSource AncestorType=TabsStudio:Tab}}" 
+             Value="1">
+  <Setter Property="Background">
+    <Setter.Value>
+      <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="Transparent" Offset="0.9"/>
+        <GradientStop Color="#FF0000" Offset="0.9"/>
+      </LinearGradientBrush>
+    </Setter.Value>
+  </Setter>
+</DataTrigger>
+
+<DataTrigger Binding="{Binding Path=(TabsStudioMarker:Properties.HighlightIndex), RelativeSource={RelativeSource AncestorType=TabsStudio:Tab}}"
+             Value="2">
+  <Setter Property="Background">
+    <Setter.Value>
+      <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="Transparent" Offset="0.9"/>
+        <GradientStop Color="#00AE00" Offset="0.9"/>
+      </LinearGradientBrush>
+    </Setter.Value>
+  </Setter>
+</DataTrigger>
+
+<DataTrigger Binding="{Binding Path=(TabsStudioMarker:Properties.HighlightIndex), RelativeSource={RelativeSource AncestorType=TabsStudio:Tab}}"
+             Value="3">
+  <Setter Property="Background">
+    <Setter.Value>
+      <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="Transparent" Offset="0.9"/>
+        <GradientStop Color="#009CFF" Offset="0.9"/>
+      </LinearGradientBrush>
+    </Setter.Value>
+  </Setter>
+</DataTrigger>
+
+<DataTrigger Binding="{Binding Path=(TabsStudioMarker:Properties.HighlightIndex), RelativeSource={RelativeSource AncestorType=TabsStudio:Tab}}"
+             Value="4">
+  <Setter Property="Background">
+    <Setter.Value>
+      <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="Transparent" Offset="0.9"/>
+        <GradientStop Color="#BC00FF" Offset="0.9"/>
+      </LinearGradientBrush>
+    </Setter.Value>
+  </Setter>
+</DataTrigger>
+
+<DataTrigger Binding="{Binding Path=(TabsStudioMarker:Properties.HighlightIndex), RelativeSource={RelativeSource AncestorType=TabsStudio:Tab}}"
+             Value="5">
+  <Setter Property="Background">
+    <Setter.Value>
+      <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="Transparent" Offset="0.9"/>
+        <GradientStop Color="#000000" Offset="0.9"/>
+      </LinearGradientBrush>
+    </Setter.Value>
+  </Setter>
+</DataTrigger>
