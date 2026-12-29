@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.38008.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NameSplit", "NameSplit\NameSplit.csproj", "{4EAEF9F9-6192-4EC1-B78A-89C854F69EDC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4EAEF9F9-6192-4EC1-B78A-89C854F69EDC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4EAEF9F9-6192-4EC1-B78A-89C854F69EDC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4EAEF9F9-6192-4EC1-B78A-89C854F69EDC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4EAEF9F9-6192-4EC1-B78A-89C854F69EDC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5E493AE9-304E-4562-B122-AEC7B5419DC1}
+	EndGlobalSection
+EndGlobal
