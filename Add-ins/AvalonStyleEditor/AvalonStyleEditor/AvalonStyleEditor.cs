@@ -19,12 +19,12 @@
 
 		private System.Reflection.Assembly AssemblyResolve(object sender, System.ResolveEventArgs args)
 		{
-			if (args.Name == "ICSharpCode.AvalonEdit, Version=4.0.0.6798, Culture=neutral, PublicKeyToken=9cc39be672370310")
+			if (args.Name.StartsWith("TabsStudio.AvalonEdit") && !args.Name.StartsWith("TabsStudio.AvalonEdit.resources"))
 			{
 				string addinsDirectory =
 					System.IO.Path.GetDirectoryName(System.Reflection.Assembly.GetExecutingAssembly().Location);
 				return System.Reflection.Assembly.LoadFrom(
-					System.IO.Path.Combine(addinsDirectory, "ICSharpCode.AvalonEdit.dll"));
+					System.IO.Path.Combine(addinsDirectory, "TabsStudio.AvalonEdit.dll"));
 			}
 			return null;
 		}
