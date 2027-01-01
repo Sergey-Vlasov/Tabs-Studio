@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <UseWPF>true</UseWPF>
+
+    <AssemblyTitle>Adds a comment from the SQL query to the tab title</AssemblyTitle>
+    <FileVersion>1.2.0</FileVersion>
+    <GenerateAssemblyInformationalVersionAttribute>false</GenerateAssemblyInformationalVersionAttribute>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="envdte" Version="17.0.31902.203" />
+    <PackageReference Include="envdte80" Version="17.0.31902.203" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="TabsStudioExt">
+      <HintPath>..\..\common\TabsStudioExt.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
