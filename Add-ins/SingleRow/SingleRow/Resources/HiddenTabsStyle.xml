@@ -1,0 +1,10 @@
+﻿<Style x:Key="DefaultHiddenTabsStyle" TargetType="TabsStudioSingleRow:HiddenTabs">
+  <Setter Property="Content" Value=">"/>
+  <Setter Property="Margin" Value="2,0,2,0"/>
+  <Setter Property="VerticalAlignment" Value="Center"/>
+  <Style.Triggers>
+    <Trigger Property="TabsStudioSingleRow:Properties.IsHiddenTabs" Value="False">
+      <Setter Property="Visibility"  Value="Collapsed"/>
+    </Trigger>
+  </Style.Triggers>
+</Style>

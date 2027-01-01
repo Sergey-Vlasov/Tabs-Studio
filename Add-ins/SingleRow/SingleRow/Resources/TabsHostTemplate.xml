@@ -1,0 +1,21 @@
+﻿<Setter Property="Template">
+  <Setter.Value>
+    <ControlTemplate TargetType="{x:Type TabsStudio:TabsHost}">
+      <Grid>
+        <Rectangle Width="{TemplateBinding Width}"
+                   Height="{TemplateBinding Height}"
+                   Fill="{TemplateBinding Background}"/>
+        <Grid>
+          <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="Auto"/>
+          </Grid.ColumnDefinitions>
+          <ContentPresenter Grid.Column="0"/>
+          <TabsStudioSingleRow:HiddenTabs Grid.Column="1"
+          TabsPanel="{Binding RelativeSource={RelativeSource AncestorType={x:Type ContentControl}}, Path=Content.Items[0]}"
+                                          />
+        </Grid>
+      </Grid>
+    </ControlTemplate>
+  </Setter.Value>
+</Setter>

@@ -1,0 +1,3 @@
+<Trigger Property="TabsStudioSingleRow:Properties.IsTabHidden" Value="True">
+  <Setter Property="Visibility"  Value="Collapsed"/>
+</Trigger>
