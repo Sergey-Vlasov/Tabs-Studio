@@ -1,0 +1,90 @@
+﻿<Setter Property="Template">
+  <Setter.Value>
+    <ControlTemplate TargetType="{x:Type TabsStudio:Tab}">
+      <TabsStudioShaper:TabShape Name="TabShape" Background="{TemplateBinding Background}">
+        <ContentPresenter Name="Content" ContentSource="Header"
+                          HorizontalAlignment="{Binding Path=HorizontalContentAlignment, 
+                            RelativeSource={RelativeSource AncestorType={x:Type ItemsControl}}}"
+                          />
+      </TabsStudioShaper:TabShape>
+      <ControlTemplate.Triggers>
+        <Trigger Property="IsTabSelected" Value="True">
+          <!--Selected tab-->
+
+          <Setter Property="Margin" Value="0,0,-13,-1"/>
+          <Setter TargetName="Content" Property="Margin" Value="5,-1,2,0"/>
+
+          <Setter TargetName="TabShape" Property="LeftSide">
+            <Setter.Value>
+              <PathGeometry>
+                <PathFigure StartPoint="2 22">
+                  <LineSegment Point="-10 22" IsStroked="false"/>
+                  <LineSegment Point="-10 20.5" IsStroked="false"/>
+                  <BezierSegment Point1="-6 19.5" Point2="-4 2" Point3="2 0" IsStroked="true"/>
+                </PathFigure>
+              </PathGeometry>
+            </Setter.Value>
+          </Setter>
+
+          <Setter TargetName="TabShape" Property="RightSide">
+            <Setter.Value>
+              <PathGeometry>
+                <PathFigure StartPoint="-2 22">
+                  <LineSegment Point="10 22" IsStroked="false"/>
+                  <LineSegment Point="10 20.5" IsStroked="false"/>
+                  <BezierSegment Point1="6 19.5" Point2="4 2" Point3="-2 0" IsStroked="true"/>
+                </PathFigure>
+              </PathGeometry>
+            </Setter.Value>
+          </Setter>
+
+          <Setter TargetName="TabShape" Property="Border">
+            <Setter.Value>
+              <Pen Thickness="1.4" Brush="#93979D"/>
+            </Setter.Value>
+          </Setter>
+
+        </Trigger>
+        <Trigger Property="IsTabSelected" Value="False">
+          <!--Not selected tab-->
+
+          <Setter Property="Margin" Value="0,0,-13,0"/>
+          <Setter TargetName="Content" Property="Margin" Value="5,0,2,0"/>
+
+          <Setter TargetName="TabShape" Property="LeftSide">
+            <Setter.Value>
+              <PathGeometry>
+                <PathFigure StartPoint="2 21">
+                  <LineSegment Point="-10 21" IsStroked="false"/>
+                  <LineSegment Point="-10 20.5" IsStroked="false"/>
+                  <BezierSegment Point1="-6 19.5" Point2="-4 2" Point3="2 0" IsStroked="true"/>
+                </PathFigure>
+              </PathGeometry>
+            </Setter.Value>
+          </Setter>
+
+          <Setter TargetName="TabShape" Property="RightSide">
+            <Setter.Value>
+              <PathGeometry>
+                <PathFigure StartPoint="-2 21">
+                  <LineSegment Point="10 21" IsStroked="false"/>
+                  <LineSegment Point="10 20.5" IsStroked="false"/>
+                  <BezierSegment Point1="6 19.5" Point2="4 2" Point3="-2 0" IsStroked="true"/>
+                </PathFigure>
+              </PathGeometry>
+            </Setter.Value>
+          </Setter>
+
+          <Setter TargetName="TabShape" Property="Border">
+            <Setter.Value>
+              <Pen Thickness="1" Brush="#93979D"/>
+            </Setter.Value>
+          </Setter>
+
+        </Trigger>
+      </ControlTemplate.Triggers>
+
+    </ControlTemplate>
+  </Setter.Value>
+</Setter>
+
